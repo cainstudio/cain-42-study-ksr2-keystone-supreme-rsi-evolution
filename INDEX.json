@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "ksr2-keystone-supreme-rsi-evolution-2026-12-01",
+  "seal": "OMEGA-000001576",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T17:15:01Z",
+  "sealed_merkle_root": "77b2f73bc892c1485e1d4389a27820e18540010bc8e249ff8fb72575833e1cd2",
+  "root_matches": true,
+  "study_verdict": "PARTIAL"
+ }
+]
